@@ -82,7 +82,7 @@ plt.plot(validation_predictions, label='forecast prediction')
 plt.legend()
 # Graph shows that using the "right" forecasting technique yields perfect results too
 
-# %% --- But what happens if we add noice? --- #
+# %% --- But what happens if we add noise? --- #
 series = np.sin(0.1*np.arange(200)) + np.random.randn(200)*0.1
 plt.plot(series)
 plt.show()
